@@ -40,3 +40,13 @@
     name: ceph-volume
     state: latest
   tags: [cephadm, packages]
+
+- name: create cephadm-recovery script
+  when: cephadm_recover_script_path != ""
+  template:
+    src: cephadm-recover.sh
+    dest: "{{ cephadm_recover_script_path }}"
+    mode: 0755
+    owner: root
+    group: root
+  tags: [cephadm, scripts]

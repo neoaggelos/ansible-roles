@@ -10,3 +10,6 @@ cephadm_install_ceph_common: true
 
 # install ceph-volume package
 cephadm_install_ceph_volume: false
+
+# create cephadm cluster recovery script (set to empty path to disable)
+cephadm_recover_script_path: "/opt/cephadm-recover.sh"
